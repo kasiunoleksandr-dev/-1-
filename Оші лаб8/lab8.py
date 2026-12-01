@@ -3,7 +3,7 @@ from google import genai
 from google.genai import types
 from mcp.server.fastmcp import FastMCP
 
-API_KEY = "AQ.Ab8RN6IKXloaUOc1izoieWt62IFwzIMoFR_y2rx6QLGQ5wNXOg"
+API_KEY = "мій аппі ключ"
 
 client = genai.Client(api_key=API_KEY)
 MODEL_ID = "gemini-3-flash-preview"
