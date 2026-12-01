@@ -60,15 +60,15 @@ async def main():
     topic = "Кіновікторина по всесвіту Гаррі Потера"
     print(f"ЗАПУСК МУЛЬТИАГЕНТНОЇ СИСТЕМИ\nТема: {topic}\n" + "="*50)
 
-    print("\n🤖 [1. Агент-планувальник думає...]")
+    print("\n [1. Агент-планувальник думає...]")
     plan = planner_agent(topic)
     print(plan)
 
-    print("\n⚙️  [2. Агент-виконавець генерує тест...]")
+    print("\n[2. Агент-виконавець генерує тест...]")
     draft_test = executor_agent(plan)
     print(draft_test)
 
-    print("\n🔍 [3. Агент-перевіряльник валідує результат...]")
+    print("\n[3. Агент-перевіряльник валідує результат...]")
     final_test = reviewer_agent(topic, draft_test)
     print(final_test)
     count_res = await mcp_server.call_tool("count_questions", {"text": final_test})
